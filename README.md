@@ -1,8 +1,6 @@
 # MiLa SparseDriveV2 — public core
 
-A source-only look at my work adapting SparseDriveV2-style coarse-to-fine planning to an existing seven-camera SparseDrive system.
-
-This release shares the reusable planner math, scoring blocks, preprocessing contracts, route adapter and synthetic tests. The full lab perception stack, rig integration, trained weights and recorded data are intentionally not distributed.
+This repository is a public release of my work adapting SparseDriveV2 for end-to-end autonomous driving on MiLa's autonomous vehicle. The implementation is a migration from MiLa's original SparseDriveV1 implementation, preserving the calibrated image projection, detection, online mapping and six-point controller interface. SparseDriveV2 improves the system with factorized path and velocity candidates and trajectory scoring. The full lab perception stack, rig integration, trained weights and recorded data are intentionally not distributed.
 
 ## Project pipeline
 
