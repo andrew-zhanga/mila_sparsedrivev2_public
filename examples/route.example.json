@@ -1,0 +1,17 @@
+{
+  "frame": "synthetic_world",
+  "source": "synthetic_example",
+  "points": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      100,
+      0
+    ]
+  ],
+  "lookahead_m": 30
+}

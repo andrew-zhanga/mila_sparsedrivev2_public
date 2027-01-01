@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "num_cameras": 7,
+  "observation_dt_s": 0.1,
+  "model_axes": "x_right_y_forward",
+  "plan_points": 6,
+  "plan_dt_s": 0.5,
+  "path_points": 60,
+  "path_interval_m": 1,
+  "num_paths": 256,
+  "num_velocities": 64,
+  "filter_num": [
+    [
+      64,
+      16
+    ],
+    [
+      16,
+      8
+    ]
+  ],
+  "ground_height_m": -1.5,
+  "ego_geometry": {
+    "ego_length": 4.5,
+    "ego_width": 1.8,
+    "ego_center_forward": 0,
+    "margin": 0
+  },
+  "ego_geometry_status": "Synthetic example dimensions only; not measurements or calibration of any vehicle."
+}
